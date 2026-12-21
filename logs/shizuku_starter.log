@@ -1,0 +1,9 @@
+warn: can't switch cgroup
+info: switching mount namespace to init...
+info: starter begin
+info: killing old process...
+info: use apk path from argv
+info: apk path is /data/app/~~kq7DF_ycmvmBWrdSbGEQgw==/moe.shizuku.privileged.api-1C2pnHpkGW63dVf8IScZMA==/base.apk
+info: starting server...
+info: shizuku_server pid is 15683
+info: shizuku_starter exit with 0

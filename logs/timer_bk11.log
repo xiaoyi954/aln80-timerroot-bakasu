@@ -1,0 +1,202 @@
+[+] build 5.10.43
+[!] setrlimit(RLIMIT_NOFILE) failed: Operation not permitted
+[+] pid=10278 cpu=2
+[ids] page_alloc=289 page_free=287 pairs=1029
+[+] low21 runtime: timer=0x5c004 delta=0x80000 copy_process=0x1d2e04 (n=512)
+[dbg3] site=0xffffffdb6305c004 low21=0x5c004 ptr=0xffffff821de0da98 req=296
+[dbg3] site=0xffffffdb6305c004 low21=0x5c004 ptr=0xffffff821de0d5f8 req=296
+[dbg3] site=0xffffffdb6305c004 low21=0x5c004 ptr=0xffffff821de0d720 req=296
+[dbg2] pid=10278 pid_recs=1055 site_ok=512 req_ok=512 alloc_ok=512 ptr_ok=512 site0=0xffffffdb6305c004 low21=0x5c004
+[dbg] n=65536 c=512 rn=18 ord0=10 ord1=18 ord2=0 pa=289
+[dbg] ptr0=0xffffff821de0da98 ptr1=0xffffff821de0d5f8
+[dbg] pfn0=0x2a3012
+[base] made=512 best=0xffffff8000000000 count=485
+[+] build 5.10.43
+[cred] attempt=0 child=10287 R=0xffffff8259cdb6c0 site_low=0xf7888 recs=1 task=0 task_recs=0
+[+] child=10287 cred=0xffffff8259cdb6c0 target(euid)=0xffffff8259cdb6d4
+[+] spray pool=2048 sockets, 256 per thread
+[+] cap_eff plant attempt 1/24
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=152 recs=4096 kept=4096
+[+] plant1 fake cred off=0xe68 blob=0x1f00 sec=0xffffff82a47eff00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff82a47eede0 A=0xffffff82a47eee68 pfn=0x2a47ee slab=0x2a47ee slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 10324 gone, SIGKILL
+[+] plant1 target=10306 etid=10324 zombie code=2 status=9 after 179ms
+[+] plant1 free_seen=0 burst hit=1 after 42ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=fake target=0xffffff8259cdb6f8
+[+] cap_eff plant A=0xffffff82a47eee68 bit7=0
+[+] cap_eff plant attempt 2/24
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 fake cred off=0xd40 blob=0x1f00 sec=0xffffff82b1191f00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff82b1190cb8 A=0xffffff82b1190d40 pfn=0x2b1190 slab=0x2b1190 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 10472 gone, SIGKILL
+[+] plant1 target=10453 etid=10472 zombie code=2 status=9 after 201ms
+[+] plant1 free_seen=1 burst hit=0 after 15002ms
+[-] plant1 burst missed; holding zombie, retryable
+[+] cap_eff plant attempt 3/24
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 fake cred off=0x1d70 blob=0x1f00 sec=0xffffff82fb389f00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff82fb389ce8 A=0xffffff82fb389d70 pfn=0x2fb389 slab=0x2fb388 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 11552 gone, SIGKILL
+[+] plant1 target=11534 etid=11552 zombie code=2 status=9 after 114ms
+[+] plant1 free_seen=0 burst hit=1 after 14ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=fake target=0xffffff8259cdb6f8
+[+] cap_eff plant A=0xffffff82fb389d70 bit7=0
+[+] cap_eff plant attempt 4/24
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 fake cred off=0x18d0 blob=0x1f00 sec=0xffffff83016a5f00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff83016a5848 A=0xffffff83016a58d0 pfn=0x3016a5 slab=0x3016a4 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 11593 gone, SIGKILL
+[+] plant1 target=11572 etid=11593 zombie code=2 status=9 after 110ms
+[+] plant1 free_seen=1 burst hit=1 after 148ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=fake target=0xffffff8259cdb6f8
+[+] cap_eff plant A=0xffffff83016a58d0 bit7=1
+[+] cred writes landed, waking child
+[mod] ko len=420240 buf=0x79a848e010 errno=0
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 fake cred off=0x11e0 blob=0x1f00 sec=0xffffff8329009f00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff8329009158 A=0xffffff83290091e0 pfn=0x329009 slab=0x329008 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 11658 gone, SIGKILL
+[+] plant1 target=11640 etid=11658 zombie code=2 status=11 after 157ms
+[-] plant1 race missed (hkip BUG path); retryable
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 fake cred off=0xd40 blob=0x1f00 sec=0xffffff8300e91f00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff8300e90cb8 A=0xffffff8300e90d40 pfn=0x300e90 slab=0x300e90 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 11738 gone, SIGKILL
+[+] plant1 target=11715 etid=11738 zombie code=2 status=9 after 170ms
+[+] plant1 free_seen=1 burst hit=0 after 15000ms
+[-] plant1 burst missed; holding zombie, retryable
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 fake cred off=0x17a8 blob=0x1f00 sec=0xffffff82585e7f00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff82585e7720 A=0xffffff82585e77a8 pfn=0x2585e7 slab=0x2585e6 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 12377 gone, SIGKILL
+[+] plant1 target=12359 etid=12377 zombie code=2 status=9 after 113ms
+[+] plant1 free_seen=1 burst hit=1 after 87ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=fake target=0xffffffdb663aa878
+[+] avc threshold raised ok=1 A=0xffffff82585e77a8
+[mod] cmd=S uid=2000 euid=2000 capeff=0xffffff83016a58d0 ret=-1 errno=1
+[+] S#0 uid=2000 euid=2000 capeff=0xffffff83016a58d0 ret=-1 errno=1
+[+] avc nodes n=2 first=0xffffff822eb84480 cand=0xffffff822eb84480
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 avc poison s=0 target=0xffffff822eb8448c A=0xffffff821d61d0b8
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff821d61d030 A=0xffffff821d61d0b8 pfn=0x21d61d slab=0x21d61c slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 12450 gone, SIGKILL
+[+] plant1 target=12432 etid=12450 zombie code=2 status=9 after 168ms
+[+] plant1 free_seen=0 burst hit=1 after 16ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=zero target=0
+[+] poison capnode=0xffffff822eb84480 A=0xffffff821d61d0b8 mask=0x10080
+[mod] cmd=S uid=0 euid=0 capeff=0xffffff83016a58d0 ret=0 errno=0
+[+] S#1 uid=0 euid=0 capeff=0xffffff83016a58d0 ret=0 errno=0
+[+] modtest: euid 0 reached (capnode=0xffffff822eb84480)
+[cred2] trace n=4096 cnt=1 last=0xffffff821689fc00
+[+] modtest newcred=0xffffff821689fc00
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 fake cred off=0x1680 blob=0x1f00 sec=0xffffff82f808ff00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff82f808f5f8 A=0xffffff82f808f680 pfn=0x2f808f slab=0x2f808e slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 12490 gone, SIGKILL
+[+] plant1 target=12470 etid=12490 zombie code=2 status=11 after 237ms
+[-] plant1 race missed (hkip BUG path); retryable
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 fake cred off=0x1d70 blob=0x1f00 sec=0xffffff8221733f00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff8221733ce8 A=0xffffff8221733d70 pfn=0x221733 slab=0x221732 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 12543 gone, SIGKILL
+[+] plant1 target=12518 etid=12543 zombie code=2 status=9 after 154ms
+[+] plant1 free_seen=1 burst hit=0 after 15000ms
+[-] plant1 burst missed; holding zombie, retryable
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 fake cred off=0x400 blob=0x1f00 sec=0xffffff824c1bdf00
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff824c1bc378 A=0xffffff824c1bc400 pfn=0x24c1bc slab=0x24c1bc slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 13205 gone, SIGKILL
+[+] plant1 target=13187 etid=13205 zombie code=2 status=9 after 213ms
+[+] plant1 free_seen=1 burst hit=1 after 339ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=fake target=0xffffff821689fc38
+[mod] cmd=R uid=0 euid=0 capeff=0xffffff824c1bc400 ret=-8888 errno=0
+[+] capeff verify 0xffffff824c1bc400
+[+] cap_eff bit16 landed
+[mod] patch ko syms n=226 slide=0x1b52c80000
+[mod] cmd=P uid=0 euid=0 capeff=0xffffff824c1bc400 ret=226 errno=0
+[+] ko symbols patched n=226
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[slab] pre-exec active=9018 total=9018
+[+] plant1 V=0xffffff80dc169970 A=0xffffff80dc1699f8 pfn=0xdc169 slab=0xdc168 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 13256 gone, SIGKILL
+[+] plant1 target=13238 etid=13256 zombie code=2 status=9 after 200ms
+[+] plant1 free_seen=1 burst hit=1 after 287ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=zero target=0xffffffdb65fbf0e8
+[+] sig_enforce zeroed
+[mod] init_module rc=-1 errno=13
+[mod] cmd=I uid=0 euid=0 capeff=0xffffff824c1bc400 ret=-1 errno=13
+[+] init_module#0 rc=-1 errno=13 capeff=0xffffff824c1bc400
+[+] post-init avc nodes n=1 errno=13
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=135 recs=4096 kept=4096
+[+] plant1 avc poison s=0 target=0xffffff8213466cb4 A=0xffffff82379bd9f8
+[slab] pre-exec active=9018 total=9153
+[+] plant1 V=0xffffff82379bd970 A=0xffffff82379bd9f8 pfn=0x2379bd slab=0x2379bc slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 13333 gone, SIGKILL
+[+] plant1 target=13315 etid=13333 zombie code=2 status=9 after 206ms
+[+] plant1 free_seen=1 burst hit=0 after 15000ms
+[-] plant1 burst missed; holding zombie, retryable
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=134 recs=4096 kept=4096
+[-] plant1 avc poison: A=0xffffff821d12d558 has no usable bit
+[killer] tid 13640 gone, SIGKILL
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=134 recs=4096 kept=4096
+[+] plant1 avc poison s=0 target=0xffffff8213466cb4 A=0xffffff824be371e0
+[slab] pre-exec active=9018 total=9153
+[+] plant1 V=0xffffff824be37158 A=0xffffff824be371e0 pfn=0x24be37 slab=0x24be36 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 13661 gone, SIGKILL
+[+] plant1 target=13643 etid=13661 zombie code=2 status=9 after 122ms
+[+] plant1 free_seen=1 burst hit=0 after 15000ms
+[-] plant1 burst missed; holding zombie, retryable
+[+] plant1 base=0xffffff8000000000 slabs=153 pfns=134 recs=4096 kept=4096
+[+] plant1 avc poison s=0 target=0xffffff8213466cb4 A=0xffffff82474a7430
+[slab] pre-exec active=9018 total=9153
+[+] plant1 V=0xffffff82474a73a8 A=0xffffff82474a7430 pfn=0x2474a7 slab=0x2474a6 slide=0x1b52c80000 recs=4096 slab_own=27/27 base=0xffffff8000000000
+[+] plant1 spray armed, releasing target
+[killer] tid 14017 gone, SIGKILL
+[+] plant1 target=13999 etid=14017 zombie code=2 status=9 after 102ms
+[+] plant1 free_seen=1 burst hit=1 after 91ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=zero target=0
+[+] poison node=0xffffff8213466ca8 A=0xffffff82474a7430 mask=0x20
+[mod] init_module rc=0 errno=0
+[mod] cmd=I uid=0 euid=0 capeff=0xffffff824c1bc400 ret=0 errno=0
+[+] init_module#1 rc=0 errno=0 capeff=0xffffff824c1bc400
+[+] MODULE LOADED (rc=0)
+[mod] reboot magic ret=-1 fd=5 errno=1
+[mod] ksu get_info ret=0 ver=35261 flags=0x5 features=0x7 uapi=6 errno=0
+[mod] cmd=K uid=0 euid=0 capeff=0xffffff824c1bc400 ret=-1 errno=5
+[+] ksu test ret=-1 fd=5 ver=35261 flags=0x5 features=0x7 uapi=4294967170 ioctl=1276888064
+[+] modtest orchestrate done
+[+] child exit status=0
+[+] done

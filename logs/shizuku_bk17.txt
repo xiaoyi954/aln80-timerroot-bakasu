@@ -1,0 +1,9 @@
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+CapEff:	000001ffffffffff
+Seccomp:	0
+Seccomp_filters:	0
+info: apk path is /data/app/~~kq7DF_ycmvmBWrdSbGEQgw==/moe.shizuku.privileged.api-1C2pnHpkGW63dVf8IScZMA==/base.apk
+info: starting server...
+info: shizuku_server pid is 10620
+info: shizuku_starter exit with 0

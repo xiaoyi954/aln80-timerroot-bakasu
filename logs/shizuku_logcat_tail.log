@@ -1,0 +1,20 @@
+12-21 08:29:54.049 15683 15730 I Service : send binder to user app bin.mt.plus in user 0
+12-21 08:29:54.049 15683 15730 V BinderSender: Uid 10238 already starts
+12-21 08:29:54.051 15683 15683 V Service : Add 0:moe.shizuku.privileged.api to power save temp whitelist for 30s
+12-21 08:29:54.053  1909  2571 I ContentProviderHelper: Need to start process moe.shizuku.privileged.api for provider ContentProviderInfo{name=moe.shizuku.privileged.api.shizuku className=moe.shizuku.manager.ShizukuManagerProvider}, callerApp: null
+12-21 08:29:54.089  1909  1959 I ActivityManager: Start proc 15764:moe.shizuku.privileged.api/u0a236 for content provider {moe.shizuku.privileged.api/moe.shizuku.manager.ShizukuManagerProvider}
+12-21 08:29:54.117 15683 15730 V BinderSender: Uid 10236 starts
+12-21 08:29:54.118 15683 15730 V Service : Add 0:moe.shizuku.privileged.api to power save temp whitelist for 30s
+12-21 08:29:54.182  1909  2571 I ContentProviderHelper: Successfully start provider ContentProviderRecord{9335c7 u0 moe.shizuku.privileged.api/moe.shizuku.manager.ShizukuManagerProvider} launchingApp=ProcessRecord{d7479ef 15764:moe.shizuku.privileged.api/u0a236} caller pid= 15683
+12-21 08:29:54.183  1909  3467 I ContentProviderHelper: Successfully start provider ContentProviderRecord{9335c7 u0 moe.shizuku.privileged.api/moe.shizuku.manager.ShizukuManagerProvider} launchingApp=ProcessRecord{d7479ef 15764:moe.shizuku.privileged.api/u0a236} caller pid= 15683
+12-21 08:29:54.185 15683 15730 I Service : send binder to user app moe.shizuku.privileged.api in user 0
+12-21 08:29:54.186 15683 15730 V BinderSender: Uid 10236 already starts
+12-21 08:29:54.188 15764 15784 I ShizukuApplication: attachApplication
+12-21 08:29:54.188 15683 15683 I Service : send binder to user app moe.shizuku.privileged.api in user 0
+12-21 08:30:03.696 15683 15698 W ConfigManager: failed to write state: java.io.IOException: Failed to create directory for /data/user_de/0/com.android.shell/shizuku.json.new
+12-21 08:30:03.691 15683 15683 W Worker  : type=1400 audit(0.0:11322): avc: denied { dac_read_search } for capability=2 scontext=u:r:shell:s0 tcontext=u:r:shell:s0 tclass=capability permissive=0
+12-21 08:30:03.691 15683 15683 W Worker  : type=1400 audit(0.0:11323): avc: denied { dac_override } for capability=1 scontext=u:r:shell:s0 tcontext=u:r:shell:s0 tclass=capability permissive=0
+12-21 08:30:03.691 15683 15683 W Worker  : type=1400 audit(0.0:11324): avc: denied { dac_read_search } for capability=2 scontext=u:r:shell:s0 tcontext=u:r:shell:s0 tclass=capability permissive=0
+12-21 08:30:03.691 15683 15683 W Worker  : type=1400 audit(0.0:11325): avc: denied { dac_override } for capability=1 scontext=u:r:shell:s0 tcontext=u:r:shell:s0 tclass=capability permissive=0
+12-21 08:30:27.436 15683 15730 V BinderSender: Uid 10238 already starts
+12-21 08:30:27.436 15683 15730 V BinderSender: Uid 10238 dead
