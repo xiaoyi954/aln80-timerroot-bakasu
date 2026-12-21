@@ -27,3 +27,6 @@ Third-party components referenced (not distributed in this repository):
   - BakaSU Manager APK — GPL-3.0 (same source)
   - Shizuku (libshizuku.so) — Apache-2.0 (RikkaApps/Shizuku)
   - timer.c is adapted from woshigenm/CVE-2026-98260 (MIT)
+  - src/dirtywrap/dirtywrap_510.c is adapted from davidwkr/CVE-2026-145930 (MIT)
+  - src/dirtywrap/netd_payload.h embeds netd_shell_payload_v2 from
+    HoneyWhiteCloud/DirtyWrap-Android (GPL-2.0 derived work)

@@ -1,0 +1,37 @@
+ALN-AL80 104.2.0.226  (update_full_base.zip -> UPDATE.APP -> BOOT @0x17eb8e00)
+boot.img sha256 5b10aa15f0215cd86e6f61321a741101ea535662c624c87743b293438c0c8d23
+kernel Image: Linux 5.10.43 (HarmonyOS@localhost) (BiSheng Mobile CPU STD], aarch64
+kallsyms rebuilt: 220377 symbols, base ffffffc010000000
+
+[1] kTLS present (built-in)
+ffffffc011a572a0 t tls_init
+ffffffc011a59598 T tls_sw_sendmsg
+ffffffc011a5b8a4 t tls_sw_do_sendpage
+ffffffc011a5b86c T tls_sw_sendpage_locked
+ffffffc011a5bdc0 T tls_sw_sendpage
+ffffffc01191ce3c T sk_msg_clone
+ffffffc01191ca0c T sk_msg_memcopy_from_iter
+
+[2] struct sk_msg layout used by this kernel (from sk_msg_memcopy_from_iter)
+  [msg+0x04]=sg.curr  [msg+0x08]=sg.end  [msg+0x0c]=sg.size
+  [msg+0x10]=sg.copybreak  [msg+0x20]=sg.data[]  (32-byte scatterlist entries)
+  tls_rec.msg_plaintext @ rec+0x18, msg_encrypted @ rec+0x2e0 (sizeof sk_msg = 0x2c8)
+  -> identical to upstream 5.10
+
+[3] tls_sw_do_sendpage does NOT advance the copy cursor (no c5a595000e26 fix)
+  only stores to msg_plaintext in the function:
+    ffffffc011a5bb34 stp w22,w23,[x8,#40]   ; sge.offset / sge.length
+    ffffffc011a5bb90 stp w8,w9,[x25,#32]    ; rec+0x20 = msg_plaintext.sg.end / .size
+  no writes to msg_plaintext.sg.curr (rec+0x1c) or .copybreak (rec+0x28)
+
+[4] tls_sw_sendmsg: no cursor reset before memcopy
+  ffffffc011a598c0 bl sk_msg_clone
+  ffffffc011a5999c bl sk_msg_memcopy_from_iter   (x2 = msg_plaintext)
+  no store through msg_plaintext pointer between the two calls
+
+[5] splice() reaches tls_sw_sendpage
+  inet_sendpage: ldr x8,[sk+0x28](sk_prot); ldr x8,[x8,#0x78](prot->sendpage); blr x8
+  tls_init: str x8,[x19,#40]  (sk->sk_prot = &tls_prots[...])
+
+[6] sk_msg_clone (used as-is, matches 5.10): appends to dst, only updates dst.end/size
+    (stp w8,w9,[x21,#8]); never touches dst.curr/dst.copybreak

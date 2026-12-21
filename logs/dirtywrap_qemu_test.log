@@ -1,0 +1,28 @@
+=== guest: Linux 5.10.43 aarch64
+=== running exploit as uid 1000 (unprivileged)
+[i] kernel: 5.10.43 (aarch64)
+[i] running as uid=1000 euid=1000
+[+] kTLS socket ready (TCP_ULP=tls, TLS_TX AES-GCM-128)
+[+] page0 readback: "DIRTYWRAP@5.10.43 ALN-AL80 page0"
+[+] page1 readback: "DIRTYWRAP@5.10.43 ALN-AL80 page1"
+[*] page still cached after fadvise, restoring with the primitive
+[+] restore check: original content back
+RESULT: PASS
+=== exploit exit=0
+=== dmesg tail:
+[    2.880660] input: gpio-keys as /devices/platform/gpio-keys/input/input0
+[    2.890280] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    2.914488] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    2.917695] platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+[    2.917874] platform regulatory.0: Falling back to sysfs fallback for: regulatory.db
+[    2.919209] ALSA device list:
+[    2.919503]   No soundcards found.
+[    2.929646] uart-pl011 9000000.pl011: no DMA platform data
+[    3.045750] Freeing unused kernel memory: 7552K
+[    3.047412] Run /init as init process
+[    3.047449]   with arguments:
+[    3.047529]     /init
+[    3.047716]   with environment:
+[    3.047744]     HOME=/
+[    3.047760]     TERM=linux
+[    6.293937] reboot: Power down
